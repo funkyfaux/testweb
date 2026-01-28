@@ -1,0 +1,22 @@
+{
+  "name": "cua-hang-cay-xanh",
+  "version": "1.0.0",
+  "description": "Website ban cay canh don gian bang HTML va CSS",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "dev": "live-server"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "website",
+    "ban-cay",
+    "cay-canh"
+  ],
+  "author": "Nover",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
